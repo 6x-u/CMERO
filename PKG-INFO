@@ -1,0 +1,53 @@
+Metadata-Version: 2.1
+Name: CMeRo
+Version: 2.0.0
+Summary: Advanced Python-to-C compiler with code obfuscation. MERO:TG@QP4RM
+Home-page: https://github.com/6x-u/CMeRo
+Author: MERO:TG@QP4RM
+License: Apache-2.0
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Operating System :: OS Independent
+Classifier: Programming Language :: Python
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Programming Language :: Python :: 3.13
+Classifier: Programming Language :: Python :: 3.14
+Classifier: Programming Language :: Python :: Implementation :: CPython
+Classifier: Programming Language :: Python :: Implementation :: PyPy
+Classifier: Programming Language :: C
+Classifier: Programming Language :: C++
+Classifier: Topic :: Software Development :: Code Generators
+Classifier: Topic :: Software Development :: Compilers
+Classifier: Topic :: Software Development :: Libraries :: Python Modules
+Classifier: Typing :: Typed
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+
+# CMeRo — Advanced Python-to-C Compiler with Obfuscation
+
+**Version 2.0.0** | **Developer: MERO:TG@QP4RM**
+
+CMeRo is a high-performance Python-to-C compiler with built-in code obfuscation,
+binary target builds (EXE/DLL/SO/PYD), and cross-platform compilation support.
+
+## Installation
+
+```bash
+pip install CMeRo
+```
+
+## Features
+
+- Compile Python/Cython code to optimized C
+- Built-in code obfuscation (--obf)
+- Build to EXE, DLL, SO, PYD targets
+- String literal encoding
+- Variable renaming
+- Junk code injection
+- Cross-platform support

@@ -1,0 +1,4 @@
+[console_scripts]
+CMeRo = CMeRo.Compiler.Main:setuptools_main
+CMeRoize = CMeRo.Build.CMeRoize:main
+cmrgdb = CMeRo.Debugger.CmrGdb:main

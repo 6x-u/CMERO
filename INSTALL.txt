@@ -1,0 +1,27 @@
+CMeRo - Installation Instructions
+==================================
+
+You have several installation options:
+
+(1) Use pip to install CMeRo from PyPI:
+
+        pip install CMeRo
+
+OR
+
+(2) From a source copy, run pip in the top directory as follows:
+
+        pip install .
+
+    This will install the CMeRo package
+    into your Python system.
+
+OR
+
+(3) If you prefer not to modify your Python
+    installation, arrange for the directory
+    containing this file (INSTALL.txt) to be in
+    your PYTHONPATH. On unix, also put the bin
+    directory on your PATH.
+
+See README.txt for pointers to other documentation.

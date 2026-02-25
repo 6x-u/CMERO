@@ -1,0 +1,8 @@
+#!/usr/bin/env python3
+
+#
+# command line frontend for CMeRoize()
+#
+
+from CMeRo.Build.CMeRoize import main
+main()

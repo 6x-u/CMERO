@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+
+"""
+Compile a Python script into an executable that embeds CPython and run it.
+Requires CPython to be built as a shared library ('libpythonX.Y').
+
+Basic usage:
+
+    python CMeRorun somefile.py [ARGS]
+"""
+
+from CMeRo.Build.BuildExecutable import build_and_run
+
+if __name__ == '__main__':
+    import sys
+    build_and_run(sys.argv[1:])

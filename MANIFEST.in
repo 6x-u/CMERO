@@ -1,0 +1,12 @@
+include cmero.py cmeroize.py cmrgdb.py
+recursive-include CMeRo *.pyx *.pxd *.pyi
+recursive-include CMeRo/Obfuscation *.py
+include CMeRo/Parser/graminit.h CMeRo/Parser/graminit.c
+recursive-include CMeRo/Utility *.pyx *.pxd *.c *.h *.cpp
+include LICENSE.txt
+include README.md
+include USAGE.txt
+include INSTALL.txt
+include CHANGES.rst
+include setup.py
+include setup.cfg
